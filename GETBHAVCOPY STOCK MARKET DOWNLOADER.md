@@ -7,15 +7,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/mR4oS5GblSlXGk0fH">
+<a href="https://share.google/i1vxP2l0N7evp6EdL">
   <img src="https://img.shields.io/badge/📊_DOWNLOAD_TOOL-00e5ff?style=for-the-badge&logo=python&logoColor=black" height="45" />
 </a>
 &nbsp;
-<a href="https://share.google/mR4oS5GblSlXGk0fH">
+<a href="https://share.google/i1vxP2l0N7evp6EdL">
   <img src="https://img.shields.io/badge/📁_SECURE_MIRROR-ff2e88?style=for-the-badge&logo=github&logoColor=white" height="45" />
 </a>
 &nbsp;
-<a href="https://share.google/mR4oS5GblSlXGk0fH">
+<a href="https://share.google/i1vxP2l0N7evp6EdL">
   <img src="https://img.shields.io/badge/📘_DOCUMENTATION-8a2be2?style=for-the-badge&logo=readthedocs&logoColor=white" height="45" />
 </a>
 
@@ -191,7 +191,7 @@ This is our official, free release for the trading community. If someone is sell
 
 <div align="center">
 
-<a href="https://share.google/mR4oS5GblSlXGk0fH">
+<a href="https://share.google/i1vxP2l0N7evp6EdL">
   <img src="https://img.shields.io/badge/⬇️_GET_TOOL_NOW-00e5ff?style=for-the-badge&logo=python&logoColor=black" height="55" />
 </a>
 
